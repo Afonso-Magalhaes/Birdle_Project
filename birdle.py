@@ -147,11 +147,3 @@ class Game:
             return
 
 Start.main_menu()
-
-class BankAccount:
-    def __init__(self, name, money, credits) -> None:
-        self.name = name
-        self.money = money
-        self.credits = credits
-
-afonsos_bank_account = BankAccount("Afonso", 1000, 30)
